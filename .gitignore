@@ -1,0 +1,10 @@
+/bin/
+# Ignore compiled class files
+*.class
+
+# Ignore notes file
+notes.txt
+
+# Ignore system files
+.DS_Store
+Thumbs.db
